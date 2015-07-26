@@ -2,8 +2,8 @@
 
 ## Animations
 * Running (1 animation)
-* Jumping (1 animation)
-* Falling (1 animation)
+* Jumping (1 frame)
+* Falling (1 frame)
 * Attacking (4 animations)
 
 ## Assets
